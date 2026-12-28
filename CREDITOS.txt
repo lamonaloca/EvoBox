@@ -3,7 +3,15 @@ CRÉDITOS DE EVOBOX
 Juego de lamonaloca · https://github.com/lamonaloca/EvoBox
 
 MÚSICA
-Canciones de Pixabay (https://pixabay.com), con su licencia de contenido:
+De OpenGameArt, de dominio público (CC0):
+- Menú: «The Budding of Consciousness», de Yoiyami
+- Partida: «First Light Particles», de Yoiyami
+  https://opengameart.org/content/first-light-particles-%E2%80%93-cc0-atmospheric-pianoambient-track
+- Desastres: mezcla de «Gladiator's Lament», de Sorth
+  (https://opengameart.org/content/gladiators-lament-epic-tragic-music),
+  y de «A Dispirited Epic» y «Epic Trial», de Eldritch Grim
+  (https://opengameart.org/content/a-dispirited-epic y https://opengameart.org/content/epic-trial)
+De Pixabay (https://pixabay.com), con su licencia de contenido:
 - leberch: «To the Clouds (Soft Piano)», «Soft Soft Music», «Soft» (510702) y «Soft» (589816)
 - AtlasAudio: «Ambient Soft» (511880)
 - AvelineMusic: «Ambient Soft» (615314)
@@ -15,6 +23,19 @@ Hechas a partir de grabaciones de Kinoton, publicadas en Freesound
 346853, 347173, 352057, 352075, 387426, 393517, 397113, 416038, 423346, 438977,
 452352, 468080, 478455, 494073, 516904, 581240, 584895, 656619, 688203, 689998,
 741166, 756286 y 832476.
+
+COMBATES, TIEMPO Y BOTONES
+Mezclas hechas con material de dominio público (CC0), casi todo de OpenGameArt:
+- Espadas: StarNinjas (https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes)
+  y MedicineStorm (https://opengameart.org/content/medieval-sound-effects-weapon-impacts)
+- Gentío: StarNinjas (https://opengameart.org/content/crowd-shoutingspeaking-ambience)
+- Disparos: Tabasco (https://opengameart.org/content/gunshot-sounds),
+  iamoneabe (https://opengameart.org/content/random-gunfire-sfx)
+  y qubodup (https://opengameart.org/content/tiny-naval-battle-sounds-set)
+- Láseres, explosiones y botones: Kenney, Sci-Fi Sounds e Interface Sounds (https://kenney.nl)
+- Lluvia: Kresiek The Furry (https://opengameart.org/content/amb-rain-loop-1)
+- Truenos: WuxiaScrub (https://opengameart.org/content/rain-long-thunder)
+- Viento: Luke.RUSTLTD (https://opengameart.org/content/wind1)
 
 OTROS SONIDOS
 - Volcán: OG Sound FX
