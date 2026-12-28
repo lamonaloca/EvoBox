@@ -37,9 +37,16 @@ Mezclas hechas con material de dominio público (CC0), casi todo de OpenGameArt:
 - Truenos: WuxiaScrub (https://opengameart.org/content/rain-long-thunder)
 - Viento: Luke.RUSTLTD (https://opengameart.org/content/wind1)
 
+VOLCÁN Y LAVA
+Mezclas hechas con material de dominio público (CC0) de OpenGameArt y Kenney:
+- Retumbar: gmason (https://opengameart.org/content/underwater-or-space-engine-rumble)
+- Temblor: mieki256 (https://opengameart.org/content/earthquake-and-open-sesame)
+- Estallidos: Kenney, Sci-Fi Sounds (https://kenney.nl), y Thimras (https://opengameart.org/content/cannon-fire)
+- Fuego: PagDev (https://opengameart.org/content/fireplace-sound-loop)
+- Burbujeo: BMacZero (https://opengameart.org/content/bubble-sound-effects)
+  y TinyWorlds (https://opengameart.org/content/boiling-water-loops)
+
 OTROS SONIDOS
-- Volcán: OG Sound FX
-- Lava: Sound Effects Portal
 - Mar: V deochistes
 - Ambiente de pueblo: Sonorizante
 
