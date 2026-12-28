@@ -18,7 +18,7 @@ Si Windows avisa de «editor desconocido», pulsa «Más información» y «Ejec
 
 Desde la 1.2.0, el juego avisa en el menú cuando hay una versión nueva y se actualiza solo. Las partidas y los ajustes no se tocan.
 
-Aquí están siempre las tres últimas versiones.
+Aquí están la última versión y las anteriores.
 
 ![Escala de ciencias y tecnologías](imagen/ciencias.jpg)
 
