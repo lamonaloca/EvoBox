@@ -1,0 +1,34 @@
+CRÉDITOS DE EVOBOX
+
+Juego de lamonaloca · https://github.com/lamonaloca/EvoBox
+
+MÚSICA
+Canciones de Pixabay (https://pixabay.com), con su licencia de contenido:
+- leberch: «To the Clouds (Soft Piano)», «Soft Soft Music», «Soft» (510702) y «Soft» (589816)
+- AtlasAudio: «Ambient Soft» (511880)
+- AvelineMusic: «Ambient Soft» (615314)
+- sub_clair: «Soft Ambient» (634887)
+
+VOCES DE ANIMALES Y PAISAJE CON PÁJAROS
+Hechas a partir de grabaciones de Kinoton, publicadas en Freesound
+(https://freesound.org/people/Kinoton/), recortadas, mezcladas y modificadas:
+346853, 347173, 352057, 352075, 387426, 393517, 397113, 416038, 423346, 438977,
+452352, 468080, 478455, 494073, 516904, 581240, 584895, 656619, 688203, 689998,
+741166, 756286 y 832476.
+
+OTROS SONIDOS
+- Volcán: OG Sound FX
+- Lava: Sound Effects Portal
+- Mar: V deochistes
+- Ambiente de pueblo: Sonorizante
+
+LETRAS
+- Digital Galaxy, de Heru Utama Putra (Timelesstype Studio), https://timelesstype.co
+- Oxanium, de The Oxanium Project Authors, licencia SIL Open Font License 1.1,
+  https://github.com/sevmeyer/oxanium
+
+MOTOR
+- Godot Engine, licencia MIT, https://godotengine.org
+- .NET, de .NET Foundation y colaboradores, licencia MIT, https://dotnet.microsoft.com
+
+Los textos completos de las licencias del motor, de .NET y de Oxanium están en LICENCIAS.txt.

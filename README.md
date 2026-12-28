@@ -21,3 +21,9 @@ Desde la 1.2.0, el juego avisa en el menú cuando hay una versión nueva y se ac
 Aquí están siempre las tres últimas versiones.
 
 ![Escala de ciencias y tecnologías](imagen/ciencias.jpg)
+
+## Créditos
+
+Música de leberch, AtlasAudio, AvelineMusic y sub_clair (Pixabay). Animales a partir de grabaciones de [Kinoton](https://freesound.org/people/Kinoton/) (Freesound). Hecho con [Godot](https://godotengine.org).
+
+La lista completa está en [CREDITOS.txt](CREDITOS.txt) y los textos de las licencias en [LICENCIAS.txt](LICENCIAS.txt).
